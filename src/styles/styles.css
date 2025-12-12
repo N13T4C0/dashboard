@@ -1,0 +1,509 @@
+:root {
+    --color-primario: #FF0000;
+    --color-fondo-panel: #12121d;
+    --color-fondo-tarjetas: #1a1a2e;
+
+    /* Colores de texto */
+    --color-texto-principal: #f1f1ff;
+    --color-texto-secundario: #8a8ab5;
+    --color-texto-claro: #ccccff;
+
+    /* colores de bordes y algns efectos */
+    --color-borde-primario: rgba(255, 0, 0, 0.3);
+    --color-borde-secundario: rgba(59, 76, 202, 0.3);
+    --color-sombra-fuerte: rgba(90, 114, 42, 0.793);
+    /* Tipografía */
+    --fuente-principal: sans-serif;
+    /* Espaciados */
+    --espacio-ventana: 2rem;
+    --espacio-panel: 2rem;
+}
+
+/* Normalizacion */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a:link,
+a:visited {
+    text-decoration: none;
+    color: inherit;
+}
+
+img,
+video,
+iframe {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+
+@font-face {
+    font-family: fuenteNieto;
+    src: url(./../assets/fuente.woff2);
+
+}
+
+@font-face {
+    font-family: PokemonFuente;
+    src: url(./../assets/Pokemon\ Solid.ttf);
+}
+
+
+
+body {
+    font-family: var(--fuente-principal);
+    color: var(--color-texto-principal);
+    background-image: url(./../assets/images/pokemonFondo.jpg);
+    display: grid;
+    place-items: center;
+    padding: var(--espacio-ventana);
+}
+
+/* contt ventana*/
+.contenedor-ventana {
+    width: 100%;
+    max-width: 80%;
+
+}
+
+/* principal */
+.panel-dashboard {
+    width: 100%;
+    height: 100%;
+    background: var(--color-fondo-panel);
+    opacity: 0.9;
+    border-radius: 5rem;
+    border: 1px solid var(--color-borde-primario);
+}
+
+
+/* contenido dashboard poner cn grid lo q pide la maestra */
+.contenido-dashboard {
+    display: grid;
+    grid-template-columns: minmax(6rem, 1fr) repeat(8, minmax(min-content, 16rem)) minmax(6rem, 1fr);
+    grid-template-rows: repeat(4, min-content);
+    grid-row-gap: 1.6rem;
+    place-items: center;
+    /* display: flex;
+    flex-direction: column; */
+    height: 100%;
+    padding: var(--espacio-panel);
+
+}
+
+.cabecera,
+.contenido,
+.pie-pagina {
+    grid-column: 1 / -1;
+}
+
+.grid-cursos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+    gap: 3rem;
+    width: 100%;
+    
+}
+
+
+
+/* cabecera */
+.cabecera {
+    font-family: PokemonFuente;
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border: 3px solid var(--color-borde-secundario);
+}
+
+.cabecera-titulo-pokemon {
+    width: 30rem;
+}
+
+.contenido-cabecera {
+    display: flex;
+    align-items: center;
+
+    gap: 1.5rem;
+}
+
+
+/* Navegación */
+.navegacion {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1rem;
+    border: 2px solid var(--color-borde-primario);
+    border-radius: 3rem;
+}
+
+.lista-navegacion {
+    display: flex;
+    gap: 2rem;
+    list-style-type: none;
+
+}
+
+.lista-navegacion a {
+    text-decoration: none;
+}
+
+/* menu sacado del hamnurguer */
+nav a {
+    color: white;
+    font-weight: bold;
+    position: relative;
+    padding: 5px;
+    transition: color 0.3s ease;
+}
+
+nav a::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.3s ease-in-out;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+nav a:hover::before {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.enlace-navegacion {
+    font-size: 1.1rem;
+    padding: 1rem;
+    border-radius: 8px;
+    color: var(--color-texto-secundario);
+}
+
+
+
+/* Slogan  */
+.seccion-presentacion {
+    
+    /* background-image: url(./../assets/images/HeroPika.jfif); */
+    background-image: url(./../assets/images/FondoSlogan.jpg);
+    /* opacity: 0.4; */
+    border-radius: 20px;
+    padding: 2.5rem;
+    margin-bottom: 2.5rem;
+    border: 1px solid var(--color-borde-primario);
+
+}
+.pantalla-fondo{
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 2rem;
+    border-radius: 2rem;
+}
+
+.contenedor-presentacion {
+    display: grid;
+    place-items: center;
+}
+
+.titulo-presentacion {
+    color: var(--color-texto-principal);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+
+}
+
+.texto-presentacion {
+    color: var(--color-texto-claro);
+    font-size: 1.1rem;
+    max-width: 900px;
+}
+
+.iconos-presentacion {
+    margin-top: 3.3rem;   
+}
+
+.icono-presentacion {
+    font-size: 3.5rem;
+    padding: 1rem;
+    background: rgba(26, 26, 46, 0.8);
+    border-radius: 15px;
+    border: 4px solid var(--color-borde-secundario);
+
+}
+
+.icono-presentacion:hover {
+    box-shadow: 0 12px 24px var(--color-sombra-fuerte);
+}
+
+.icono-presentacion:nth-child(1) {
+    color: #FFDE00;
+    border-color: rgba(255, 222, 0, 0.3);
+}
+
+.icono-presentacion:nth-child(2) {
+    color: #FF6B35;
+    border-color: rgba(255, 107, 53, 0.3);
+}
+
+.icono-presentacion:nth-child(3) {
+    color: #1E90FF;
+    border-color: rgba(30, 144, 255, 0.3);
+}
+
+.icono-presentacion:nth-child(4) {
+    color: #32CD32;
+    border-color: rgba(50, 205, 50, 0.3);
+}
+
+button {
+  color: #ecf0f1;
+    cursor:pointer;
+    font-size: 17px;
+  background-color: #e67e22;
+  border: 1px solid #f39c12;
+  border-radius: 5px;
+  padding: 10px;
+  box-shadow: 0px 6px 0px #d35400;
+}
+
+
+/* TAREJTAS */
+.tarjeta-curso {
+    background: var(--color-fondo-tarjetas);
+    border-radius: 1.8rem;
+    padding: 2rem;
+    padding-left: 1.5rem;
+    transition: transform 0.3s ease;
+    /* display: flex;
+    flex-direction: column;
+    align-items: center; */
+    gap: 1.2rem;
+}
+
+.tarjeta-curso:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
+
+.icono-curso {
+    font-size: 3rem;
+    color: var(--color-primario);
+}
+
+.titulo-curso {
+    font-size: 1.6rem;
+    color: var(--color-texto-principal);
+}
+
+.descripcion-curso {
+    font-size: 1.3rem;
+    color: var(--color-texto-claro);
+    line-height: 1.5;
+}
+
+.boton-accion {
+    background: #e67e22;
+    color: white;
+    border-radius: 0.8rem;
+    padding-top: 0.8rem;
+    padding-left: 1.6rem;
+    font-size: 1.3rem;
+    cursor: pointer;
+    box-shadow: 0 6px 0 #d35400;
+    width: 100%;
+}
+
+.boton-accion:hover {
+    background: #d35400;
+    transform: translateY(2px);
+    box-shadow: 0 3px 0 #b04400;
+}
+
+/* tarjeta destacada */
+
+.tarjeta-destacada {
+    background-color: var(--color-fondo-tarjetas);
+    /* grid-column: 3/ -1; */
+    grid-column: span 3;
+    border-radius: 2rem;
+
+}
+
+
+.tarjeta-destacada .flip-card-inner {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.tarjeta-destacada:hover .flip-card-inner {
+    transform: rotateY(200deg);
+}
+.imagen-destacada img{
+    width: 100%;
+    height: 18em;
+    object-fit: cover;
+}
+.imagen-destacada {
+    -webkit-box-shadow: 4px -4px 15px 0px #FF1F1F, 12px -11px 7px 0px #FF9376, 20px -5px 7px 0px #FFE264, 20px 6px 7px 0px #F6FF33, 13px 12px 17px 0px #FF9527, 2px 17px 17px 0px #FF0000, -9px 21px 18px 0px #FFF212, -9px 6px 11px 0px #FF0808, -11px -9px 11px 0px #FFFA17, -11px -9px 11px 0px #FFFA17, 5px 5px 15px 5px rgba(0, 0, 0, 0);
+    box-shadow: 4px -4px 15px 0px #FF1F1F, 12px -11px 7px 0px #FF9376, 20px -5px 7px 0px #FFE264, 20px 6px 7px 0px #F6FF33, 13px 12px 17px 0px #FF9527, 2px 17px 17px 0px #FF0000, -9px 21px 18px 0px #FFF212, -9px 6px 11px 0px #FF0808, -11px -9px 11px 0px #FFFA17, -11px -9px 11px 0px #FFFA17, 5px 5px 15px 5px rgba(0, 0, 0, 0);
+}
+.titulo-destacado {
+    font-family: PokemonFuente;
+}
+.flip-card-front, .flip-card-back {
+    position: absolute;
+    height: 100%;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; */
+    display: grid;
+    place-items: center;
+    backface-visibility: hidden;
+    text-align: center;
+}
+
+.tarjeta-destacada .flip-card-back {
+    transform: rotateY(180deg);
+    background: linear-gradient(120deg, #161625, #1a1a2e);
+    border-color: var(--color-primario);
+    color: white;
+}
+
+.tarjeta-destacada .flip-card-back .icono-curso {
+    font-size: 3rem;
+}
+/* Titulo */
+.titulo-seccion {
+    font-size: 2rem;
+    background: linear-gradient(to right, #CF0909 0%, #FFF838 41%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 2rem;
+}
+
+/* footer */
+.pie-pagina {
+    padding: 2rem;
+    text-align: center;
+    border-top: 1px solid var(--color-borde-primario);
+    margin-top: 2rem;
+}
+
+.redes-sociales {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+}
+
+.enlace-red-social {
+    color: var(--color-texto-secundario);
+    font-size: 1.4rem;
+}
+
+.enlace-red-social:hover {
+    color: var(--color-texto-principal);
+    transform: scale(1.2);
+}
+/* Efecto de carga inicial */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.panel-dashboard {
+    animation: fadeInUp 2s ease-out;
+}
+
+
+/*  iconos flotacion no le gusta a paqui :( */
+/* @keyframes float {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.icono-presentacion {
+    animation: float 3s ease-in-out infinite;
+} */
+
+/* MEDIA QUERY QUE NO OLVIDAR */
+
+/* Tablet */
+@media (max-width: 992px) {
+    .cabecera-titulo-pokemon {
+        width: 100%;
+        max-width: 25rem;
+    }
+
+    .contenido-cabecera {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.2rem;
+    }
+
+    .lista-navegacion {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.5rem;
+    }
+    .grid-cursos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+        padding: 0 1rem;
+    }
+
+    .tarjeta-destacada {
+        grid-column: span 2; 
+    }
+}
+
+@media (max-width: 768px) {
+    .titulo-presentacion {
+        font-size: 2rem;
+    }
+
+    .texto-presentacion {
+        font-size: 1.2rem;
+        max-width: 100%;
+    }
+
+    .iconos-presentacion {
+        gap: 2rem;
+    }
+
+    .grid-cursos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.8rem;
+    }
+}

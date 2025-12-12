@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Jose Antonio Nieto Perez">
+    <meta name="description" content="MiniDashboard de Pokemon, dashboard Pokemon">
+    <meta name="robots" content="index, nofollow">
+    <title>MiniDashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./src/styles/styles.css">
+</head>
+
+<body>
+    <div class="contenedor-ventana">
+
+        <div class="panel-dashboard">
+            <div class="contenido-dashboard">
+
+                <header class="cabecera">
+                    <div class="contenido-cabecera">
+                        <!-- <h1 class="titulo-dashboard">MiniDashboard Pokémon</h1> -->
+                        <img src="./src/assets/images/Mini-Dasboard-Pokemon-12-12-2025.png"
+                            alt="Titulo cone estilo pokemon" class="cabecera-titulo-pokemon">
+                        <nav class="navegacion">
+                            <ul class="lista-navegacion">
+                                <li><a href="#inicio" class="enlace-navegacion">Inicio</a></li>
+                                <li><a href="#cursos" class="enlace-navegacion">Cursos</a></li>
+                                <li><a href="#registro" class="enlace-navegacion">Registro</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </header>
+
+                <main class="contenido">
+
+                    <!-- el slogan -->
+                    <section class="seccion-presentacion">
+                        <div class="pantalla-fondo">
+                            <div class="contenedor-presentacion">
+                                <h2 class="titulo-presentacion">Conviertete en Ash Ketchup</h2>
+                                <p class="texto-presentacion">Domina las técnicas de entrenamiento, combate y crianza de
+                                    Pokémon. Aprende de los mejores entrenadores de todas las regiones y descubre los
+                                    secretos para convertirte en un verdadero experto.</p>
+                                <div class="iconos-presentacion">
+                                    <i class="fas fa-bolt icono-presentacion" aria-hidden="true"></i>
+                                    <i class="fas fa-fire icono-presentacion" aria-hidden="true"></i>
+                                    <i class="fas fa-tint icono-presentacion" aria-hidden="true"></i>
+                                    <i class="fas fa-leaf icono-presentacion" aria-hidden="true"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                    </section>
+
+                    <section class="seccion-cursos">
+                        <h2 class="titulo-seccion">Cursos Disponibles</h2>
+
+                        <div class="grid-cursos">
+
+                            <!-- tarjeta 1 -->
+                            <article class="tarjeta-curso">
+                                <figure class="imagen-entrenamientoBasico">
+                                    <img src="./src/assets/images/EntrenamientoBasico.webp"
+                                        alt="Entrenamiento basico pokemon">
+                                </figure>
+                                <figcaption>
+                                    <div class="contenedor-icono-curso">
+                                        <i class="fas fa-gamepad icono-curso" aria-hidden="true"></i>
+                                    </div>
+                                    <h3 class="titulo-curso">Entrenamiento Básico</h3>
+                                    <p class="descripcion-curso">Aprende los fundamentos para capturar y entrenar tus
+                                        primeros Pokémon.</p>
+                                    <button class="boton-accion">ver más ...</button>
+                                </figcaption>
+
+                            </article>
+
+                            <!-- tarjeta 2 -->
+                            <article class="tarjeta-curso">
+                                <div class="contenedor-icono-curso">
+                                    <i class="fas fa-crosshairs icono-curso" aria-hidden="true"></i>
+                                </div>
+                                <h3 class="titulo-curso">Estrategias de Combate</h3>
+                                <p class="descripcion-curso">Domina los tipos elementales y ventajas en batallas
+                                    Pokémon.</p>
+                                <button class="boton-accion">ver mas ...</button>
+                            </article>
+
+                            <!-- tarjeta 3 DESTACADA -->
+                            <article class="tarjeta-curso tarjeta-destacada">
+                                <div class="flip-card-inner">
+                                    <!-- Cara frontal -->
+                                    <div class="flip-card-front">
+                                        <figure class="imagen-destacada">
+                                            <img src="./src/assets/images/BrockCardNuevo.webp"
+                                                alt="Carta destacada de Brock">
+                                        </figure>
+                                        <figcaption class="texto-destacado">
+                                            <div class="contenedor-icono-curso">
+                                                <i class="fas fa-crown icono-destacado" aria-hidden="true"></i>
+                                                
+                                            </div>
+                                            <div class="titulo-destacado">¡Nuevo!</div>
+                                            <h3 class="titulo-curso">Curso para Maestros Pokémon</h3>
+                                            <p class="descripcion-curso">Programa intensivo para aspirantes a Maestro
+                                                Pokémon. Incluye técnicas avanzadas de combate y estrategia.</p>
+                                            <button class="boton-accion">ver más ...</button>
+                                        </figcaption>
+                                    </div>
+
+                                    <!-- Cara trasera -->
+                                    <div class="flip-card-back">
+                                        <h3 class="titulo-curso">¡Domina todas las regiones!</h3>
+                                        <p class="descripcion-curso">
+                                            Acceso exclusivo a simulacros de Liga Pokémon, mentoría con entrenadores de
+                                            élite y certificación oficial al finalizar.
+                                        </p>
+                                        <div class="contenedor-icono-curso">
+                                            <i class="fas fa-trophy icono-curso" aria-hidden="true"></i>
+                                        </div>
+                                        <p>
+                                            ¡Plazas limitadas! Solo 20 alumnos por edición
+                                        </p>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- tarjeta 4 -->
+                            <article class="tarjeta-curso">
+                                <div class="contenedor-icono-curso">
+                                    <i class="fas fa-egg icono-curso" aria-hidden="true"></i>
+                                </div>
+                                <h3 class="titulo-curso">Crianza Pokémon</h3>
+                                <p class="descripcion-curso">Aprende sobre reproducción, huevos y herencia de
+                                    movimientos.</p>
+                                <button class="boton-accion">ver más ...</button>
+                            </article>
+
+                            <!-- tarjeta 5 -->
+                            <article class="tarjeta-curso">
+                                <div class="contenedor-icono-curso">
+                                    <i class="fas fa-mountain icono-curso" aria-hidden="true"></i>
+                                </div>
+                                <h3 class="titulo-curso">Exploración de Cuevas</h3>
+                                <p class="descripcion-curso">Técnicas para explorar áreas rocosas y encontrar Pokémon
+                                    tipo roca/tierra.</p>
+                                <button class="boton-accion">ver más ...</button>
+                            </article>
+
+                            <!-- tarjeta 6 -->
+                            <article class="tarjeta-curso">
+                                <div class="contenedor-icono-curso">
+                                    <i class="fas fa-water icono-curso" aria-hidden="true"></i>
+                                </div>
+                                <h3 class="titulo-curso">Entrenamiento Acuático</h3>
+                                <p class="descripcion-curso">Especialización en Pokémon acuáticos y técnicas de
+                                    surf/buceo.</p>
+                                <button class="boton-accion">ver más ...</button>
+                            </article>
+
+                            <!-- tarjeta 7 -->
+                            <article class="tarjeta-curso">
+                                <div class="contenedor-icono-curso">
+                                    <i class="fas fa-trophy icono-curso" aria-hidden="true"></i>
+                                </div>
+                                <h3 class="titulo-curso">Preparación para Ligas</h3>
+                                <p class="descripcion-curso">Entrenamiento específico para competir en las ligas Pokémon
+                                    oficiales.</p>
+                                <button class="boton-accion">ver más ...</button>
+                            </article>
+
+                            <!-- tarjeta 8 -->
+                            <article class="tarjeta-curso">
+                                <div class="contenedor-icono-curso">
+                                    <i class="fas fa-microscope icono-curso" aria-hidden="true"></i>
+                                </div>
+                                <h3 class="titulo-curso">Investigación Pokémon</h3>
+                                <p class="descripcion-curso">Métodos científicos para estudiar el comportamiento y
+                                    evolución Pokémon.</p>
+                                <button class="boton-accion">ver más ...</button>
+                            </article>
+
+                        </div>
+                    </section>
+                </main>
+
+                <!-- Pie de página -->
+                <footer class="pie-pagina">
+                    <div class="contenedor-pie">
+                        <div class="redes-sociales">
+                            <a href="https://www.instagram.com/pokemon/?hl=en" class="enlace-red-social" aria-label="Twitter">
+                                <i class="fab fa-twitter icono-red-social" aria-hidden="true"></i>
+                                <span>Twitter</span>
+                            </a>
+                            <a href="https://www.instagram.com/pokemon/?hl=en" class="enlace-red-social" aria-label="Instagram">
+                                <i class="fab fa-instagram icono-red-social" aria-hidden="true"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="https://www.instagram.com/pokemon/?hl=en" class="enlace-red-social" aria-label="YouTube">
+                                <i class="fab fa-youtube icono-red-social" aria-hidden="true"></i>
+                                <span >YouTube</span>
+                            </a>
+                            <a href="https://www.instagram.com/pokemon/?hl=en" class="enlace-red-social" aria-label="Facebook">
+                                <i class="fab fa-facebook icono-red-social" aria-hidden="true"></i>
+                                <span >Facebook</span>
+                            </a>
+                            <a href="https://www.instagram.com/pokemon/?hl=en" class="enlace-red-social" aria-label="Twitch">
+                                <i class="fab fa-twitch icono-red-social" aria-hidden="true"></i>
+                                <span>Twitch</span>
+                            </a>
+                        </div>
+                    </div>
+                </footer>
+
+            </div>
+        </div> 
+    </div>
+</body>
+
+</html>
